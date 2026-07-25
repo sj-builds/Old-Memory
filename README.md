@@ -52,8 +52,8 @@ Particle System
  ▼
 UI Layer
 ```
-
 ---
+</div>
 
 # Engine Features
 
