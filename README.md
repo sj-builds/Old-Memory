@@ -13,13 +13,7 @@ Type before the words reach the ground. Improve your speed, accuracy, and reflex
 
 ---
 
-🎮 **Play Online:** *Coming Soon*
-
-📹 **Gameplay Demo**
-
-<img src="./assets/demo.gif" width="800">
-
-</div>
+(🎮 **Play Online:** )[https://oldmemory.vercel.app]
 
 ---
 
@@ -188,7 +182,7 @@ As the **Engine Developer**, I designed and implemented the core gameplay system
 Clone the repository
 
 ```bash
-git clone https://github.com/<username>/old-memory.git
+git clone https://github.com/sj-builds/old-memory.git
 ```
 
 Open the project
