@@ -13,7 +13,7 @@ Type before the words reach the ground. Improve your speed, accuracy, and reflex
 
 ---
 
-[🎮 **Play Online:**](https://oldmemory.vercel.app)
+[🎮 **Play Online**](https://oldmemory.vercel.app)
 
 ---
 
